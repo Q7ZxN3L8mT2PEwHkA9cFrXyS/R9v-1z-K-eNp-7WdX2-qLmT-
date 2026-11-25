@@ -833,6 +833,7 @@ nipradilol ✓
 nitrendipine ✓
 nitrilase ✓
 nitrilases ✓
+nkem-nkum ✓
 nkukoli ✓
 nkumbi ✓
 noakhali ✓
@@ -920,6 +921,7 @@ ourayites ✓
 ovotransferrin ✓
 ovotransferrins ✓
 ovitrap ✓
+ovitraps ✓
 oxadixyl ✓
 oxadixyls ✓
 oxaziridine ✓
@@ -1207,6 +1209,7 @@ ubenimex ✓
 ugrandite ✓
 ugrandites ✓
 ularitide ✓
+ularitides ✓
 ulkatcho ✓
 ulinastatin ✓
 ultrabithorax ✓
