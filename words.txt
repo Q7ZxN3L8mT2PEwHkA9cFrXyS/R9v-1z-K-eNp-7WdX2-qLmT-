@@ -614,10 +614,6 @@ cycloguanil ✓
 cyflufenamid ✓
 cyflufenamids ✓
 d'alembertian ✓
-d-glucose ✓
-d-glucoses ✓
-d-lactate ✓
-d-penicillamine ✓
 dactolisib ✓
 daeji ✓
 daejis ✓
@@ -646,8 +642,6 @@ decorrelator ✓
 decorrelators ✓
 delafossite ✓
 delafossites ✓
-dembow ✓
-dembows ✓
 demethylase ✓
 demethylases ✓
 depsidone ✓
@@ -804,6 +798,8 @@ endolysosome ✓
 endolysosomes ✓
 endoribonuclease ✓
 endoribonucleases ✓
+enediol ✓
+enediols ✓
 eneolithic ✓
 enoate ✓
 enoates ✓
@@ -1169,7 +1165,6 @@ irghizites ✓
 irigwe ✓
 isibongo ✓
 isibongos ✓
-isindebele ✓
 isocapnia ✓
 isocapnic ✓
 isorhynchophylline ✓
@@ -1292,6 +1287,7 @@ kpeego ✓
 kpessi ✓
 kpwe ✓
 krymchak ✓
+kryz ✓
 kuanyama ✓
 kudiya ✓
 kukicha ✓
@@ -2140,6 +2136,7 @@ siwu ✓
 skyfall ✓
 sm ✓
 smen ✓
+smens ✓
 smetana ✓
 smetanas ✓
 smuon ✓
@@ -221309,7 +221306,6 @@ kryptons
 kryptops
 krytron
 krytrons
-kryz
 kryzhanovskite
 kryzhanovskites
 krzysztof
